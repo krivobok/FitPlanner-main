@@ -1,0 +1,134 @@
+/* src/components/WorkoutForm/WorkoutForm.css */
+.workout-form {
+  background: var(--bg-secondary);
+  padding: 1.8rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+  max-width: 600px; /* 🔑 Увеличено с 500px до 600px */
+  width: 92vw;
+  max-height: 90vh;
+  overflow-y: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+.workout-form__title {
+  margin-top: 0;
+  color: var(--text-primary);
+  text-align: center;
+  margin-bottom: 1.25rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.workout-form__error {
+  color: var(--error);
+  background-color: rgba(244, 67, 54, 0.1);
+  padding: 0.85rem;
+  border-radius: 6px;
+  margin-bottom: 1.25rem;
+  border-left: 4px solid var(--error);
+  font-size: 0.95rem;
+}
+
+.workout-form__group {
+  margin-bottom: 1.25rem;
+}
+
+.workout-form__label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.workout-form__input,
+.workout-form__select,
+.workout-form__textarea {
+  width: 100%;
+  padding: 0.85rem;
+  border: 1px solid var(--text-secondary);
+  border-radius: 6px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.workout-form__input:focus,
+.workout-form__select:focus,
+.workout-form__textarea:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 2px rgba(74, 111, 165, 0.2);
+}
+
+.workout-form__textarea {
+  resize: vertical;
+  min-height: 80px;
+  max-height: 180px;
+  line-height: 1.5;
+  overflow-y: auto;
+}
+
+.workout-form__textarea::-webkit-scrollbar {
+  width: 6px;
+}
+
+.workout-form__textarea::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+  border-radius: 3px;
+}
+
+.workout-form__textarea::-webkit-scrollbar-thumb {
+  background: var(--text-secondary);
+  border-radius: 3px;
+}
+
+.workout-form__textarea::-webkit-scrollbar-thumb:hover {
+  background: var(--text-primary);
+}
+
+.workout-form__actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.workout-form__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Мобильные устройства */
+@media (max-width: 500px) {
+  .workout-form {
+    padding: 1.2rem;
+    max-height: 88vh;
+    width: 96vw;
+  }
+  .workout-form__title {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  .workout-form__actions {
+    flex-direction: column;
+  }
+  .workout-form__textarea {
+    min-height: 90px;
+    max-height: 140px;
+  }
+}
+
+/* Очень узкие экраны */
+@media (max-width: 360px) {
+  .workout-form {
+    padding: 1rem;
+    width: 98vw;
+  }
+}
